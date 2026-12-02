@@ -32,7 +32,7 @@ Methodology and write-ups of closed findings: coming soon.
 The first problems were the Grothendieck constants of order 3 and 4.
 
 - **[kg-window-bounds](https://github.com/Prospe-Labs/kg-window-bounds)** — upper bounds for the Grothendieck constants of
-  order 3 and 4, K_G(3) ≤ 1.4451349 and K_G(4) ≤ 1.5196642, from mixtures of local strategies of our own, with
+  order 3 and 4, K_G(3) ≤ 1.4451349 and K_G(4) ≤ 1.5192663, from mixtures of local strategies of our own, with
   proofs, reproducible verifiers and the history of the work (1 December 2026). Status: verified by independent
   programs; academic review pending.
 
